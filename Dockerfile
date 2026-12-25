@@ -1,5 +1,5 @@
 # The Rakazo release this template runs. Bump it together with .rock8cloud/blueprint.json.
-FROM ghcr.io/elie222/rakazo/app:v0.38.0
+FROM ghcr.io/elie222/rakazo/app:v0.43.0
 
 USER root
 RUN apt-get update \
